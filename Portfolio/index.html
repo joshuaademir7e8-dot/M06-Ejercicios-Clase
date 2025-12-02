@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio de JS</title>
+    <script src="js1.js" defer></script>
+    <link rel="stylesheet" href="Calcular.css">
+</head>
+<body>
+    <H1>Hola, bienvenido a mi sitio web!</H1>
+    <p>En un mundo lleno de colores, ¿cuál es tu favorito?</p>
+
+    <form id="primoForm" onsubmit="return false;">
+        <label for="inicio">Inicio</label>
+        <input id="inicio" type="number" value="0" min="0" required />
+        <label for="final">Final</label>
+        <input id="final" type="number" value="0" min="0" required />
+        <button type="button" onclick="numeroPrimo()">Calcular</button>
+    </form>
+    <div id="resultado" aria-live="polite"></div>
+</body>
+</html>
